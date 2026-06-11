@@ -1,0 +1,329 @@
+---
+title: "The Disaster Management Cycle"
+author: "Dr Arun Mitra"
+institute: "Dept of Community and Family Medicine, AIIMS, Bibinagar"
+date: today
+format:
+  revealjs:
+    slide-number: true
+    logo: aiims_bibinagar_logo.png
+    css: style.css
+    self-contained: true
+    embed-resources: true
+    mermaid-format: svg
+---
+
+## Contents
+
+- What we mean by hazard, vulnerability, and disaster
+- The four phases of the disaster management cycle
+- India's institutional framework (DM Act, 2005)
+- The 2018 Kerala floods, phase by phase
+- The doctor's role in response and recovery
+
+
+
+
+
+# What is a disaster? {.inverse background-color="#1f5560"}
+
+## Hazard is not the same as disaster
+
+
+- A **hazard** is a threatening event: heavy rain, an earthquake, an outbreak
+- A **disaster** is what happens when a hazard meets a population that cannot cope
+- The same hazard can pass harmlessly, or turn deadly. The difference is [vulnerability]{.important}
+
+##
+
+![](images/venn-hazard-disaster.jpg){width="100%"}
+
+
+
+## Risk has three parts
+
+::: {.important}
+Risk = Hazard × Vulnerability ÷ Capacity
+:::
+
+. . .
+
+- **Hazard**: the threatening event itself, such as a flood, cyclone, or earthquake
+- **Vulnerability**: conditions that expose people to harm, such as where and how they live
+- **Capacity**: the resources and systems that help a community cope and recover
+
+
+
+# The disaster management cycle {.inverse background-color="#1f5560"}
+
+## Four phases, repeating
+
+```{mermaid}
+%%| fig-width: 9
+%%| fig-height: 3.4
+flowchart LR
+  M[Mitigation] --> P[Preparedness] --> R[Response] --> Re[Recovery]
+  Re -.-> M
+```
+
+- **Mitigation**: reduce the risk before anything happens
+- **Preparedness**: plan, warn, and train for when it does
+- **Response**: rescue, relief, and emergency health care
+- **Recovery**: rebuild, and rebuild better
+
+## Disaster Management Cycle
+
+![](images/Disaster-management-cycle-removebg-preview.png){width="100%"}
+
+# India's framework {.inverse background-color="#1f5560"}
+
+## Disaster Management Act, 2005 {.smaller}
+
+The Act moved India from a relief-centred system to a proactive one.
+
+```{mermaid}
+%%| fig-width: 10
+%%| fig-height: 3
+flowchart TD
+  NDMA["NDMA, national, chaired by the PM"] --> SDMA["SDMA, state, chaired by the CM"]
+  SDMA --> DDMA["DDMA, district, chaired by the Collector"]
+  NDMA --> NDRF["NDRF, specialist response force"]
+```
+
+- **NDMA**: apex policy body
+- **SDMA**: state authority, chaired by the Chief Minister
+- **DDMA**: district authority, the operational unit on the ground
+- **NDRF**: trained response force, deployable nationwide
+
+# Case study · Kerala, August 2018 {.inverse background-color="#1f5560"}
+
+## The scale {.smaller}
+
+:::: {.columns}
+
+::: {.column width="55%"}
+- Worst floods in Kerala since 1924
+- **433 deaths** officially, with later counts up to 483
+- **1.4 million** people displaced into 3,274 relief camps
+- **5.4 million** affected, about one in six residents
+- **13 of 14 districts** flooded
+- Damage and loss assessed at **₹26,720 crore**
+:::
+
+::: {.column width="45%"}
+![](images/cleaning_home.jpg){width="100%"}
+
+::: {.callout-note appearance="simple"}
+Cleaning a home after the water receded. CC BY-SA 4.0.
+:::
+:::
+
+::::
+
+
+## Reading Kerala through the risk equation {.smaller}
+
+The same three lenses explain the 2018 disaster.
+
+- **Hazard**: rainfall 164% above normal in the first 19 days of August
+- **Vulnerability**: floodplain settlement and reservoirs held near full, with weak warnings
+- **Capacity**: rescue forces, fishermen, and the relief system that limited the toll
+
+::: {.callout-note appearance="simple"}
+High hazard met high vulnerability. Strong capacity is what kept the toll from being far worse.
+:::
+
+## Same place, six months apart
+
+```{=html}
+<iframe src="curtain.html" width="100%" height="480"
+        style="border:0; border-radius:6px" loading="lazy"></iframe>
+```
+
+
+## A compound disaster {.smaller}
+
+Two drivers acted together.
+
+::: {.panel-tabset}
+
+### The rainfall
+
+- June was 15% above normal, July 18%, and 1 to 19 August **164%** above normal
+- The three-day peak of 15 to 17 August matched the great flood of 1924
+- One and two-day totals had return periods of roughly 75 and 200 years
+
+### The reservoirs
+
+- For the first time, **35 of 54 dams** were opened
+- Six of seven major reservoirs were over 90% full by 8 August, leaving almost no cushion
+- Most dams were run for power and irrigation, not flood control
+
+:::
+
+::: {.callout-important}
+Scholarly view: extreme rain was the primary cause, but reservoir operation worsened the downstream impact.
+:::
+
+## Phase 1 · Mitigation: the weak link {.smaller}
+
+What could have lowered the risk years earlier was missing.
+
+- **Idukki dam rule curve** had not been reviewed since 1983
+- **No floodplain zoning law**; auditors later found 913 encroachments of water bodies
+- Western Ghats ecology warnings (Gadgil Committee, 2011) were not acted on
+- No state flood or landslide hazard maps
+
+::: {.callout-note appearance="simple"}
+The 2021 CAG audit confirmed these as systemic, not incidental, failures.
+:::
+
+## Phase 2 · Preparedness: the warning gap {.smaller}
+
+- IMD issued escalating colour-coded alerts, and the situation was monitored daily
+- But Kerala had **no independent flood or landslide early-warning system**
+- Quantitative rainfall forecasts under-predicted the actual fall
+- Some dam-release alerts travelled by **WhatsApp** rather than formal channels
+- Residents in several towns reported receiving no evacuation warning
+
+::: {.callout-important}
+A warning that does not reach the last household is not preparedness.
+:::
+
+## Phase 3 · Response: one of India's largest rescues {.smaller}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+- **58 NDRF teams**, the highest single-state deployment
+- Army, Navy, Air Force, and Coast Guard operations
+- The Navy alone rescued **16,843** people
+- Together the forces saved over **60,000** lives
+:::
+
+::: {.column width="50%"}
+![](images/rescue_meeting_night.jpg){width="100%"}
+
+::: {.callout-note appearance="simple"}
+Night rescue planning, Kollam. CC BY-SA 4.0.
+:::
+:::
+
+::::
+
+## Phase 3 · The community responded first {.smaller}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+- About **4,537 fishermen** with 669 boats are estimated to have saved **65,000** people
+- **Kudumbashree** women's groups mobilised in the hundreds of thousands
+- Volunteer technologists ran **keralarescue.in** to triage rescue requests
+:::
+
+::: {.column width="50%"}
+![](images/collection_center.jpg){width="100%"}
+
+::: {.callout-note appearance="simple"}
+Relief collection centre, Thiruvananthapuram. CC BY-SA 3.0.
+:::
+:::
+
+::::
+
+::: {.callout-tip appearance="simple"}
+<b>Ask:</b> Why were untrained local fishermen so effective when official teams stood down at night?
+:::
+
+## Phase 3 · The health response {.smaller}
+
+This is where the doctor's work concentrates.
+
+:::: {.columns}
+
+::: {.column width="55%"}
+- Safe water and sanitation in 3,274 camps
+- **Mass doxycycline prophylaxis** for anyone who waded through floodwater
+- Disease surveillance restarted quickly
+- **Leptospirosis** still rose to **1,318 confirmed cases and 53 deaths**
+- Dengue, diarrhoeal disease, and chickenpox were also reported
+:::
+
+::: {.column width="45%"}
+![](images/hospital_perumbavoor.jpg){width="100%"}
+
+::: {.callout-note appearance="simple"}
+A flooded hospital, Perumbavoor. CC BY-SA 3.0.
+:::
+:::
+
+::::
+
+::: {.callout-important}
+Given 5.4 million affected, the contained epidemic toll counts as a relative public health success.
+:::
+
+## Phase 4 · Recovery: build back better {.smaller}
+
+- India's **first full Post-Disaster Needs Assessment**, with UN and World Bank support, October 2018
+- Total damage and loss assessed at **₹26,720 crore**, recovery needs at ₹31,000 crore
+- The **Rebuild Kerala Initiative** set a green and resilient reconstruction plan
+- Health, housing, and water were treated as sectors to rebuild, not just repair
+
+::: {.callout-note appearance="simple"}
+Recovery is the bridge back to mitigation. Better-built systems lower the next disaster's risk.
+:::
+
+# Pulling it together {.inverse background-color="#1f5560"}
+
+## The cycle maps to the Sendai Framework {.smaller}
+
+| Cycle phase | Sendai priority (2015 to 2030) |
+|:--|:--|
+| Mitigation | P1 Understand risk; P3 Invest in risk reduction |
+| Preparedness | P2 Strengthen risk governance |
+| Response | P4 Enhance preparedness for response |
+| Recovery | P4 Build back better |
+
+::: {.callout-note appearance="simple"}
+India's National Disaster Management Plan was the first national plan aligned with all four Sendai priorities.
+:::
+
+## Where does the doctor fit?
+
+Mostly in **response and recovery**:
+
+- Triage and emergency care
+- Relief-camp health: safe water, sanitation, crowding
+- Disease surveillance and **prophylaxis**, as with doxycycline for leptospirosis
+- Dignified and safe **dead-body management**
+- Immunisation and **psychological first aid**
+
+::: {.callout-important}
+Disaster management is everyone's job, but the camp's health is the doctor's.
+:::
+
+
+
+## Summary 
+
+- A disaster is a hazard meeting a **vulnerable, under-prepared** population
+- The cycle is **continuous**: recovery feeds the next round of mitigation
+- Kerala's **response was strong**; the **preparedness and mitigation** phase was the weak link
+- **Community responders** were decisive
+- The doctor's frontline is **camp health, surveillance, and prophylaxis**
+
+
+
+## References {.smaller}
+
+- Central Water Commission. *Study Report: Kerala Floods of August 2018.* 2018.
+- KSDMA. *Kerala Post-Disaster Needs Assessment (PDNA).* February 2019.
+- IDSP. *Outbreak of Leptospirosis in Kerala.* PMC6541470.
+- Disaster Management Act, 2005, Government of India.
+- UNDRR. *Sendai Framework for Disaster Risk Reduction 2015 to 2030.*
+- NASA Earth Observatory. *Before and After the Kerala Floods.* Satellite imagery, public domain.
+
+## Questions?
+
+# Thank you 
